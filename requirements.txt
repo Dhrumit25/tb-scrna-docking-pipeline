@@ -1,0 +1,12 @@
+biopython
+gseapy
+harmonypy==0.0.10
+leidenalg
+matplotlib
+numba
+numpy
+pandas
+rdkit
+scanpy
+scrublet
+seaborn

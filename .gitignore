@@ -1,0 +1,42 @@
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+.numba_cache/
+
+# Raw data and generated single-cell analysis outputs
+GSE296399_RAW/
+phase1_results/
+phase2_macrophage_results/
+phase3_deg_enrichment_results/
+phase4_host_response_prioritization_results/
+phase4_pathogen_targets/
+*.h5ad
+
+# Generated docking outputs and local ligand-library conversions
+redocking/
+inha_screen/results/
+ethr_screen/results/
+fda_ligands/pdbqt/
+*.log
+*.zip
+
+# Keep separately downloaded and generated ligand-library files out of the
+# public repository. Document their source and preparation steps instead.
+fda_ligands/
+prep_log.txt
