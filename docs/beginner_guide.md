@@ -28,6 +28,24 @@ If you only want to use the project, use the `main` branch after the changes
 are merged. You do not need to understand the pull-request page or its red
 and green lines.
 
+### What is this project about?
+
+This repository has **two independent modules** about tuberculosis (TB):
+
+1. **Host scRNA-seq:** studies human immune cells in TB granulomas. It asks,
+   “How are human immune cells responding during infection?”
+2. **Pathogen docking:** uses GNINA to ask, “Which compounds might bind the
+   bacterial proteins InhA and EthR?”
+
+The bridge between them is biological interpretation and literature
+rationale. The scRNA-seq results do **not** automatically choose InhA or EthR,
+and you do not need to run one module before the other. InhA and EthR are
+proteins from the TB bacterium, chosen because of pathogen biology and
+drug-resistance relevance.
+
+Read the [project overview](project_overview.md) if you want the simple
+diagram and a fuller explanation of what the repository is and is not.
+
 ## 2. Download the project
 
 Choose **one** of these two ways.

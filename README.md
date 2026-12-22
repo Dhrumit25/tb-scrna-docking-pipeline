@@ -27,6 +27,54 @@ separate copied scripts for every target.
 > hands-on components of the original project. Computational hits require
 > experimental validation.
 
+## How the two modules fit together
+
+scRNA-seq and docking are different methods. This repository keeps both
+because they were two sides of one tuberculosis host–pathogen project, not
+because one automatically feeds the other.
+
+```text
+MODULE A: HOST SIDE                    BRIDGE                    MODULE B: PATHOGEN SIDE
+
+Human granuloma scRNA-seq      Biological interpretation       M. tuberculosis proteins
+        |                       and literature rationale        InhA and EthR
+        v                                |                                |
+Macrophage/immune-cell states            |                                v
+Markers and pathways                     |                       GNINA compound screening
+        |                                |                                |
+"How are human immune cells              |                       "Which compounds might
+ responding during infection?"           |                        bind bacterial targets?"
+```
+
+| Part | Main question | Input | Output |
+| --- | --- | --- | --- |
+| **Module A: host scRNA-seq** | How do human immune cells respond in TB granulomas? | 10x, `.h5ad`, or count-CSV expression data | QC plots, processed data, clusters, UMAPs, markers, optional DEG/enrichment |
+| **Bridge** | How should the host context and bacterial-target rationale be interpreted together? | Literature, disease biology, and careful human judgement | Biological hypotheses; no automatic target list |
+| **Module B: pathogen docking** | Which compounds might bind bacterial InhA/EthR? | Prepared receptor/ligand PDBQT files and GNINA config | Docking manifest and GNINA outputs |
+
+**Important:** InhA and EthR are _Mycobacterium tuberculosis_ proteins chosen
+from pathogen biology and drug-resistance rationale. They were not direct
+outputs of the human scRNA-seq analysis, and human differentially expressed
+genes do not automatically become docking targets.
+
+You may run either module independently. Running scRNA-seq is not required
+before docking, and running docking is not required after scRNA-seq.
+
+### What this repository is / is not
+
+**It is** a reusable record of a TB host–pathogen project with two independent
+modules: exploratory human scRNA-seq analysis and configurable GNINA docking
+for prepared bacterial receptors/ligands.
+
+**It is not** an automatic host-to-target discovery pipeline, clinical
+guidance, proof that a screened compound treats TB, or an automated
+ligand/protein PDBQT-preparation tool. Ligand/protein preparation is a parked
+future idea and is not included yet.
+
+Read the [project overview](docs/project_overview.md) for the plain-English
+architecture, bridge, inputs/outputs, why both modules stay in one repository
+for now, and future integration ideas.
+
 ## What it does
 
 ### scRNA-seq
@@ -59,6 +107,9 @@ provenance need to be handled by the user.
 
 ## Repository layout
 
+- `docs/project_overview.md` — plain-English explanation of the host
+  scRNA-seq module, biological bridge, pathogen docking module, and honest
+  scope.
 - `docs/beginner_guide.md` — plain-English setup, demo, data, docking, and
   troubleshooting guide for new GitHub/Python users.
 - `src/tb_pipeline/` — supported reusable scRNA-seq and GNINA package.
