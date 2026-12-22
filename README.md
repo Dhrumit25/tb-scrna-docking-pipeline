@@ -332,11 +332,28 @@ The final project report describes:
   three InhA resistance-associated mutant structures, and wild-type EthR:
   10,945 dockings and 31 putative dual-target hits.
 - Nebivolol as the only compound reported to pass the affinity threshold on
-  all five receptors, followed by AMBER molecular dynamics and
+  all five receptors, followed by molecular dynamics and
   MM-GBSA/MM-PBSA assessment for the EthR complex.
 
 These are computational hypotheses. They do not demonstrate antibacterial
 activity, target engagement in cells, safety, or clinical usefulness.
+
+### Original major project results
+
+Selected figures from the original major-project report — real-data UMAPs,
+the docking-score heatmap, the nebivolol pose and the EthR
+MM-GBSA/MM-PBSA comparison, each with sources and limitations — are on the
+[project results page](docs/project_results.md). Figures are from a
+five-member B.Tech project team guided by Dr. Mitun Chakraborty at Parul
+University. They are report results, separate from the synthetic demo
+output shown in the quick start above.
+
+<img src="docs/assets/project/fig-4-3-umap-leiden-clusters.svg" alt="UMAP of 9,693 quality-filtered TB granuloma cells from GEO GSE296399, coloured by Leiden cluster (17 clusters). Original project result, not demo data." width="640">
+
+*Original project result: UMAP of 9,693 quality-filtered granuloma cells
+(GEO GSE296399) coloured by Leiden cluster. See the
+[project results page](docs/project_results.md) for all figures and
+captions.*
 
 See [`docs/methods_and_scope.md`](docs/methods_and_scope.md) for what was
 completed, what was removed from the original ambitious protocol, and what
@@ -361,9 +378,9 @@ GNINA command planning, and a complete synthetic scRNA-seq run.
   results or figures.
 - Do not redistribute DrugBank/FDA-derived ligand files unless the source
   licence allows it.
-- Project guide and team credit are intentionally not finalised in this
-  rebuild. Confirm the exact contributor list and preferred credit wording
-  with the guide/team before a public release that names contributors.
+- Figures on the [project results page](docs/project_results.md) are from a
+  five-member B.Tech project team guided by Dr. Mitun Chakraborty at Parul
+  University.
 
 This repository is released under the [MIT License](LICENSE). The licence
 covers the repository code and documentation; third-party data, structures,
