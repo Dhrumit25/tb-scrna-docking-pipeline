@@ -1,5 +1,9 @@
 # TB scRNA-seq and docking pipeline
 
+**Single-cell RNA-seq analysis pipeline with Scanpy, plus GNINA molecular docking for tuberculosis drug repurposing**
+
+A reusable single-cell RNA-seq analysis pipeline for Scanpy scRNA-seq QC, clustering, UMAP, marker genes, differential expression and enrichment, developed alongside GNINA molecular docking against the tuberculosis targets InhA and EthR. It is a host–pathogen transcriptomics and drug-repurposing project example: the scRNA-seq and docking modules can also be run independently on other datasets and targets.
+
 ## Start here
 
 **New to GitHub/Python? Start here:** read the
@@ -26,6 +30,19 @@ separate copied scripts for every target.
 > established Scanpy workflows. Docking and molecular dynamics were the main
 > hands-on components of the original project. Computational hits require
 > experimental validation.
+
+## Who is this for? Common use cases
+
+- Students learning **Scanpy scRNA-seq analysis**: QC filtering, normalisation, PCA, Leiden clustering, UMAP, marker genes, DEG and enrichment.
+- Researchers exploring **host–pathogen transcriptomics**, using tuberculosis granuloma immune cells as the worked example.
+- Computational drug-discovery students interested in **GNINA molecular docking** and tuberculosis drug repurposing against InhA and EthR.
+- Anyone who wants a synthetic demo first, then the same commands on their own 10x, `.h5ad` or count-CSV data.
+
+Companion tools: prepare protein/ligand PDBQT files with
+[protein-ligand-prep-pipeline](https://github.com/Dhrumit25/protein-ligand-prep-pipeline),
+then run AutoDock Vina or GNINA batch docking with
+[vina-gnina-docking-pipeline](https://github.com/Dhrumit25/vina-gnina-docking-pipeline).
+
 
 ## How the two modules fit together
 
@@ -68,8 +85,10 @@ for prepared bacterial receptors/ligands.
 
 **It is not** an automatic host-to-target discovery pipeline, clinical
 guidance, proof that a screened compound treats TB, or an automated
-ligand/protein PDBQT-preparation tool. Ligand/protein preparation is a parked
-future idea and is not included yet.
+ligand/protein PDBQT-preparation tool. For preparation, use the companion
+[protein-ligand-prep-pipeline](https://github.com/Dhrumit25/protein-ligand-prep-pipeline);
+for general Vina/GNINA batch docking, use
+[vina-gnina-docking-pipeline](https://github.com/Dhrumit25/vina-gnina-docking-pipeline).
 
 Read the [project overview](docs/project_overview.md) for the plain-English
 architecture, bridge, inputs/outputs, why both modules stay in one repository
@@ -104,6 +123,29 @@ for now, and future integration ideas.
 GNINA itself, prepared ligand libraries, raw expression data, and molecular
 dynamics trajectories are not distributed here. Their licences, size, and
 provenance need to be handled by the user.
+
+## FAQ
+
+### Can I use the scRNA-seq pipeline for a disease other than tuberculosis?
+
+Yes. The Scanpy workflow accepts 10x, `.h5ad` or count-CSV data and performs QC, clustering, UMAP, markers, optional DEG and enrichment. Change the QC thresholds, metadata groups, marker interpretation and enrichment gene sets for your tissue, species and experiment.
+
+### Does scRNA-seq automatically find docking targets?
+
+No. In this project, InhA and EthR were chosen from *Mycobacterium tuberculosis* biology and drug-resistance rationale. Human differentially expressed genes do not automatically become bacterial docking targets; the bridge is biological interpretation.
+
+### Can I run only docking, without scRNA-seq?
+
+Yes. The GNINA module runs independently on prepared receptor/ligand PDBQT files. For general single-ligand or batch AutoDock Vina/GNINA docking, the companion [vina-gnina-docking-pipeline](https://github.com/Dhrumit25/vina-gnina-docking-pipeline) may be simpler.
+
+### How do I prepare ligands and proteins for docking?
+
+Use [protein-ligand-prep-pipeline](https://github.com/Dhrumit25/protein-ligand-prep-pipeline) to convert SMILES to PDBQT and prepare receptor PDBQT files, then inspect protonation, cofactors and the docking box before screening.
+
+### Does a good GNINA score prove a compound treats tuberculosis?
+
+No. Docking is a computational hypothesis. Poses need inspection, followed by molecular dynamics and experimental validation before any biological claim.
+
 
 ## Repository layout
 
