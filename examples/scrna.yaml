@@ -1,0 +1,23 @@
+scrna:
+  # Final-report starting points. Always inspect the QC plots for a new dataset
+  # before treating these thresholds as appropriate.
+  min_genes: 500
+  max_genes: 6000
+  max_mito_percent: 10.0
+  min_cells_per_gene: 3
+  target_sum: 10000
+  n_top_genes: 2000
+  n_pcs: 50
+  n_neighbors: 15
+  leiden_resolution: 0.5
+  random_seed: 42
+
+  # Optional two-group differential expression. Remove these three lines if
+  # the metadata does not contain comparable biological groups.
+  # groupby: condition
+  # group_a: case
+  # group_b: control
+
+  # Optional offline enrichment against a GMT file you supply, for example
+  # MSigDB/GO/KEGG/Reactome gene sets obtained under their own terms.
+  # enrichment_gmt: gene_sets.gmt

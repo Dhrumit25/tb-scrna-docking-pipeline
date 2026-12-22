@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this workflow, please cite the repository and the original data/software sources."
+title: "TB scRNA-seq and docking pipeline"
+version: 0.2.0
+license: MIT
+authors:
+  - family-names: "Parmar"
+    given-names: "Dhrumitsinh"
+abstract: >-
+  Reusable exploratory scRNA-seq processing and configurable GNINA docking
+  workflow developed from a tuberculosis host-response and drug-repurposing
+  project.
+keywords:
+  - tuberculosis
+  - single-cell RNA sequencing
+  - Scanpy
+  - molecular docking
+  - GNINA
+  - InhA
+  - EthR

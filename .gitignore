@@ -40,3 +40,17 @@ fda_ligands/pdbqt/
 # public repository. Document their source and preparation steps instead.
 fda_ligands/
 prep_log.txt
+
+# Reusable pipeline outputs and local inputs
+results/
+data/raw/
+data/processed/
+ligands/
+*.h5
+*.loom
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+*.egg-info/
+build/
+dist/

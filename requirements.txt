@@ -1,12 +1,12 @@
-biopython
-gseapy
-harmonypy==0.0.10
-leidenalg
-matplotlib
-numba
-numpy
-pandas
-rdkit
-scanpy
-scrublet
-seaborn
+# Runtime dependencies. For an editable install, prefer: pip install -e .
+anndata>=0.11,<0.12
+leidenalg>=0.10,<0.13
+matplotlib>=3.8,<4
+numpy>=1.26,<2.3
+pandas>=2.2,<3
+PyYAML>=6,<7
+scanpy>=1.11,<1.12
+scikit-learn>=1.5,<2
+scipy>=1.14,<2
+seaborn>=0.13,<0.14
+statsmodels>=0.14,<0.16
