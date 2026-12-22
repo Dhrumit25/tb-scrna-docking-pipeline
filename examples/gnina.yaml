@@ -1,0 +1,25 @@
+gnina:
+  # Install GNINA separately and put it on PATH, or replace this with its path.
+  gnina_binary: gnina
+
+  # Prepared ligand files are not distributed with this repository. Put your
+  # own .pdbqt files here, or point ligand_dir to an existing library.
+  ligand_dir: ligands
+  ligand_glob: "*.pdbqt"
+  output_dir: results/gnina
+  exhaustiveness: 8
+  num_modes: 9
+  seed: 42
+
+  targets:
+    # Centres below are the co-crystallised-ligand centres recorded for the
+    # prepared 4TZK/5MYT receptors in this repository. Re-derive and verify
+    # them if you change receptor preparation, chain, or coordinate frame.
+    - name: InhA_4TZK
+      receptor: receptors/4TZK_receptor.pdbqt
+      center: [8.792884, 32.467000, 60.410396]
+      size: [20.0, 20.0, 20.0]
+    - name: EthR_5MYT
+      receptor: receptors/5MYT_receptor.pdbqt
+      center: [-29.660318, -14.608636, -2.663409]
+      size: [25.0, 25.0, 25.0]
