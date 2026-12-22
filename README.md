@@ -1,5 +1,15 @@
 # TB scRNA-seq and docking pipeline
 
+## Start here
+
+**New to GitHub/Python? Start here:** read the
+[beginner guide](docs/beginner_guide.md). It explains, in plain steps, how to
+download the project as a ZIP, install Python, open a terminal, run the demo,
+find the output pictures/tables, and fix common errors.
+
+**Already comfortable with Python and the terminal?** Go straight to
+[Quick start](#quick-start) below.
+
 A reusable workflow for exploratory single-cell RNA-seq processing and
 configurable GNINA docking. It grew out of a B.Tech project on host macrophage
 states in tuberculosis granulomas and computational repurposing of
@@ -49,6 +59,8 @@ provenance need to be handled by the user.
 
 ## Repository layout
 
+- `docs/beginner_guide.md` — plain-English setup, demo, data, docking, and
+  troubleshooting guide for new GitHub/Python users.
 - `src/tb_pipeline/` — supported reusable scRNA-seq and GNINA package.
 - `examples/` — editable scRNA-seq and GNINA YAML configurations.
 - `tests/` — config, input, enrichment, GNINA-planning, and demo tests.
