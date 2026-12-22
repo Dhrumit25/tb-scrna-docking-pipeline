@@ -2,6 +2,8 @@
 
 **Single-cell RNA-seq analysis pipeline with Scanpy, plus GNINA molecular docking for tuberculosis drug repurposing**
 
+[![CI](https://github.com/Dhrumit25/tb-scrna-docking-pipeline/actions/workflows/ci.yml/badge.svg)](https://github.com/Dhrumit25/tb-scrna-docking-pipeline/actions/workflows/ci.yml)
+
 A reusable single-cell RNA-seq analysis pipeline for Scanpy scRNA-seq QC, clustering, UMAP, marker genes, differential expression and enrichment, developed alongside GNINA molecular docking against the tuberculosis targets InhA and EthR. It is a host–pathogen transcriptomics and drug-repurposing project example: the scRNA-seq and docking modules can also be run independently on other datasets and targets.
 
 ## Start here
