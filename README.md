@@ -69,6 +69,10 @@ Markers and pathways                     |                       GNINA compound 
 | **Bridge** | How should the host context and bacterial-target rationale be interpreted together? | Literature, disease biology, and careful human judgement | Biological hypotheses; no automatic target list |
 | **Module B: pathogen docking** | Which compounds might bind bacterial InhA/EthR? | Prepared receptor/ligand PDBQT files and GNINA config | Docking manifest and GNINA outputs |
 
+![Workflow: Module A host scRNA-seq analysis and Module B pathogen GNINA docking are connected only by biological interpretation, not automatic data flow.](docs/assets/workflow.svg)
+
+*The two modules side by side. Interpretation connects them; data does not flow automatically from one to the other.*
+
 **Important:** InhA and EthR are _Mycobacterium tuberculosis_ proteins chosen
 from pathogen biology and drug-resistance rationale. They were not direct
 outputs of the human scRNA-seq analysis, and human differentially expressed
@@ -186,6 +190,12 @@ tb-pipeline demo --output-dir results/demo
 The demo contains planted expression programmes and deliberately poor-quality
 cells. It verifies installation and generates every major output type, but it
 is **not biological data** and its clusters must not be interpreted as results.
+
+![UMAP plot of the synthetic demo data coloured by Leiden cluster: 246 cells after QC in 3 clusters. Demo data only, not biological results.](docs/assets/demo-umap.svg)
+
+*Actual output of the synthetic demo (`results/demo/figures/umap_leiden.png`
+is the same plot as a PNG). The three clusters are planted programmes in
+fake data — a check that the pipeline runs, not a finding.*
 
 ## Run your own scRNA-seq data
 
